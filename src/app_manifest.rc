@@ -1,0 +1,12 @@
+// 应用程序清单资源脚本。
+// 编译为 default-manifest.o 供 MinGW gcc 链接时自动采用（-L 指向该文件所在目录），
+// 取代工具链自带的默认清单，从而启用 Common Controls v6 视觉样式与 DPI 感知。
+// 清单资源 ID 必须为 1（CREATEPROCESS_MANIFEST_RESOURCE_ID），类型必须为数值 24（RT_MANIFEST）。
+
+#include "app_resources.h"
+
+#ifndef RT_MANIFEST
+#define RT_MANIFEST 24
+#endif
+
+IDR_APP_MANIFEST RT_MANIFEST "app.manifest"

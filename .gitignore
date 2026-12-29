@@ -1,0 +1,13 @@
+# 构建产物
+build/
+dist/
+*.o
+*.obj
+*.exe
+
+# 编辑器与系统文件
+.vs/
+.vscode/
+*.user
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,35 @@
+// 资源脚本（UTF-8 编码，必须使用 windres -c 65001 编译）。
+// 相对路径以本文件所在目录为基准。
+
+#include "app_resources.h"
+
+IDI_APP_ICON    ICON    "app.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "吕了了"
+            VALUE "FileDescription", "TarBackupFlow"
+            VALUE "FileVersion", "1.0"
+            VALUE "InternalName", "TarBackupFlow"
+            VALUE "OriginalFilename", "TarBackupFlow.exe"
+            VALUE "ProductName", "TarBackupFlow"
+            VALUE "ProductVersion", "1.0"
+            VALUE "LegalCopyright", "版权所有 (C) 2026 吕了了"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
